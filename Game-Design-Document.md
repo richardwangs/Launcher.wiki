@@ -85,6 +85,7 @@ _finishing a playable build_
 _starting the polish_
 * [goals for the week]
 * [Find edge cases and debug 2 days]
+* [add creature selection screen 1 day]
 * [add art and sound effects 2 day]
 
 
