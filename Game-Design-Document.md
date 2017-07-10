@@ -26,7 +26,7 @@
 [the main character will be coming at you at a very fast pace and you will have to tap at the right time to make it fly the farthest. After you launched into the air you have to tilted your phone to avoid objects]
 
 #### Level Design
-[randomly generated objects while flying through the air]
+[randomly generated objects will block you path while flying through the air]
 
 [Back to top ^](#)
 
