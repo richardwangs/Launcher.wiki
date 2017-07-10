@@ -59,20 +59,34 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
-* [setup the basic game 2 day]
-* [get all the different types of obstacles 1 day]
+* [setup the basic game 3 day]
 * [get a upgrade menu for the upgrades and stuff 2 day]
 
 
+
+
 #### Week 3
-* [tweaking or adjustments]
+* [makes tutorial 1 day]
+* [tweak the power and distances for the upgrades and items 1 day]
+* [get all the different types of obstacles 2 day]
+* [tweaking or adjustments] 1 day
+
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
+* [ask for feedback  1 day]
+* [adjust to feedback  2 day]
+* [ask for more feedback 1 day]
+* [adjust base on feedback 1 day]
+
+
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
+* [Find edge cases and debug 2 days]
+* [add art and sound effects 2 day]
+
 
 #### Week 6
 _submitting to the App Store_
