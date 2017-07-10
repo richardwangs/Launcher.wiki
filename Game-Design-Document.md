@@ -59,10 +59,13 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* [setup the basic game 2 day]
+* [get all the different types of obstacles 1 day]
+* [get a upgrade menu for the upgrades and stuff 2 day]
+
 
 #### Week 3
-* [goals for the week]
+* [tweaking or adjustments]
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
